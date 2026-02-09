@@ -1,0 +1,12 @@
+{
+    "task": "regression",
+    "metric_used": "rmse",
+    "models_tested": {
+        "LinearRegression": 0.0472,
+        "DecisionTree": 0.0066,
+        "KNN": 0.0171,
+        "GradientBoosting": 0.0036
+    },
+    "best_model": "GradientBoosting",
+    "best_score": 0.0036
+}

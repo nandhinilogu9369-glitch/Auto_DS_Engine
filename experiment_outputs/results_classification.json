@@ -1,0 +1,12 @@
+{
+    "task": "classification",
+    "metric_used": "accuracy",
+    "models_tested": {
+        "LogisticRegression": 0.6683,
+        "DecisionTree": 0.5684,
+        "KNN": 0.6226,
+        "GradientBoosting": 0.6655
+    },
+    "best_model": "LogisticRegression",
+    "best_score": 0.6683
+}
