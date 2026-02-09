@@ -111,5 +111,4 @@ All generated outputs are saved in the `experiment_outputs/` directory, includin
 * `results_classification.json` – Classification experiment results
 * `results_regression.json` – Regression experiment results
 
-The presence of these files confirms that the PoC executed successfully and produced valid results.
 =======
