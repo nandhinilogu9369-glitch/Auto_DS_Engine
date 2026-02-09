@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Auto-DS Engine — Autonomous Data Science Pipeline
 
 ## Project Objective
